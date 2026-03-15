@@ -1,0 +1,7 @@
+{
+  "name": "Institutional Event Planner",
+  "description": "A production-grade SaaS platform for managing educational institution events with multi-level approval workflows, analytics, and automated notifications.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
